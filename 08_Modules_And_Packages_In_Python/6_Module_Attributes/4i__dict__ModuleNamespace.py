@@ -2,7 +2,7 @@
 # Author  : codingwithamar@gmail.com
 # File    : 4i__dict__ModuleNamespace.py
 # Path    : Python-Programming-Language/08_Modules_And_Packages_In_Python/6_Module_Attributes/4i__dict__ModuleNamespace.py
-# Subject : # Subject : Modules and Packages in Python
+# Subject : Modules and Packages in Python
 # Description :  __dict__	: Module Namespace - Advanced Example
 # =============================================================================
 # Uses the setup from section 0
